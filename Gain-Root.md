@@ -5,7 +5,7 @@ Primarily works on <b>NPCs</b> due to their low security on users and primarily 
 <br />
 <h3>Source Code</h3>
 
-```lua
+```js
 gainRoot = function(shell)
     crypto = include_lib("/lib/crypto.so")
     if not crypto then
