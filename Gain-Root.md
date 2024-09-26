@@ -1,4 +1,3 @@
-<h1>Gain Root</h1>
 Will attempt to gain a **root** shell on a machine if given a shell object on the machine.
 Primarily works on **NPCs** due to their low security on users and primarily exploits the fact users have read permissions to the `/etc/passwd` file and write permissions to a user in the `/home` directory.
 <br />
