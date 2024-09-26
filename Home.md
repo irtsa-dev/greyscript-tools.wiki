@@ -1,1 +1,6 @@
-Welcome to the greyscript-tools wiki!
+<h1 align="center"><b>greyscript-tools</b></h1>
+<h3 align="center">Tool Pages: </h3>
+<p align="center"><a href="https://github.com/irtsa-dev/greyscript-tools/wiki/Gain-Root">Gain Root</a></p>
+<p align="center"><a href="https://github.com/irtsa-dev/greyscript-tools/wiki/Num-to-Sprite">Num to Sprite</a></p>
+<p align="center"><a href="https://github.com/irtsa-dev/greyscript-tools/wiki/Progress-Bar">Progress Bar</a></p>
+<br />
