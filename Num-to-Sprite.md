@@ -6,7 +6,7 @@ Note that if it seems that the picture is only a single pixel, check the given f
 <br />
 <h3>Source Code</h3>
 
-```lua
+```js
 //Imports bltings (https://github.com/irtsa-dev/builtin-greyscript)
 import_code("/bin/bltings")
 
