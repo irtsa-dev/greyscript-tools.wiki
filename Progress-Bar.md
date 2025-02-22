@@ -5,7 +5,7 @@ Note the `loopProgressBar()` function also takes a <b>function</b> <i>(func)</i>
 <br />
 <h3>Source Code</h3>
 
-```js
+```lua
 __parseStyle = function(style)
     style = style.split(",")
     if style[-1] == "" then style.pop
