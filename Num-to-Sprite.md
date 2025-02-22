@@ -6,9 +6,24 @@ Note that if it seems that the picture is only a single pixel, check the given f
 <br />
 <h3>Source Code</h3>
 
-```js
-//Imports bltings (https://github.com/irtsa-dev/builtin-greyscript)
-import_code("/bin/bltings")
+```lua
+//Additional Functions (from bltings)
+list.applyFunction = function(func)
+    for i in range(self.len - 1)
+        self[i] = func(self[i])
+    end for
+    return self
+end function
+
+
+
+string.group = function(groupsize)
+    strings = []
+    for i in range(0, str(self).len, groupsize)
+        strings.push(str(self)[i : [i + groupsize, str(self).len].min])
+    end for
+    return strings
+end function
 
 
 
