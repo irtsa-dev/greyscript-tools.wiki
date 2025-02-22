@@ -4,7 +4,7 @@ Given a filename (assuming it is a binary file), it will return what should be t
 <br />
 <h3>Source Code</h3>
 
-```js
+```lua
 fileSize = function(filename)
     num = 0
     for i in range(0, filename.len - 1)
